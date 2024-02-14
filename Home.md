@@ -2,6 +2,11 @@ Welcome to the SkiesSkins wiki! This is still a work in progress and will be upd
 
 ***
 
+### Getting Started
+Learn how to download, install, and start the initial mod setup [here](https://github.com/PokeSkies/SkiesSkins-Wiki/wiki/Getting-Started).
+
+***
+
 ### Commands and Permissions
 Commands and Permissions can be found [here](https://github.com/PokeSkies/SkiesSkins-Wiki/wiki/Commands-and-Permissions).
 
