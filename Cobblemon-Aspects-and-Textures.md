@@ -1,3 +1,5 @@
+**WORK IN PROGRESS NOTICE**
+
 This guide will explain the process of using Cobblemon's systems to create custom textured or formed Pokemon. At the center of creating skins is the Cobblemon Aspect system, which dictates which textures, models, and animations are displayed for a given Pokemon. Understanding this system is important to properly setting up your skin system for the future! There are several guides out there explaining parts of this system, but some of them don't cover details that pertain exactly to this use case. Either way, I would recommend reading the "[Custom Pokemon](https://cobblemon.com/en/guides)" guide from the Cobblemon Team either before or after this guide.
 
 # Fundamentals
