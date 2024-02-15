@@ -1,0 +1,1 @@
+Info about using Cobblemon's aspect system to create "skins"
