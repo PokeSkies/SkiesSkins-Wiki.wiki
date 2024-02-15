@@ -26,9 +26,22 @@ If you've never created either of these packs before, fundamental to the both re
 **// TODO: Add more pack creation information**
 
 # Creating Your Skin
-So how do I start creating my skin? Well assuming your skin only modifies the texture, not a model, you're going to need: an idea, textures, aspect/feature assignment files, and a resolver file. For skins that go a step further and modify models, animations, posers, or stats, read the next section on [Advanced Skins]().
+So, how do I start creating my skin? Assuming your skin only modifies the texture, you're going to need: an idea, textures, aspect/feature assignment files, and a resolver file. For skins that go a step further and modify models, animations, posers, or stats, please read the next section on [Advanced Skins]() after this one.
 
-### The idea
+### The Idea
+Hopefully, you've got this part covered already, but in case you haven't, you will need an idea of what you want to make. Keeping things simple to start with helps to simplify the implementation. For this example, I am going to be using the community-made idea of taking Voltorb and turning it into a Master Ball. This will be a very simple color change instead of a massive re-texture.
+
+### The Textures
+Creating the texture is arguably the hardest part. Assuming you're making the textures yourself, you'll need to first download the Pokemon's base texture files and then modify them. The easiest way to download the textures is directly from the Cobblemon Repo's assets. Now, an important warning here about git repositories. They are an ever-evolving place, which means assets often get updated or uploaded before the next update has been released. You will want to ensure the assets you are downloading are in the already released version and have not been changed for a future release. The best way to do so is by comparing the last changed date of the files to the date of the last release. If your files have been updated since the last release, it's recommended to either wait for the next release before making your skin (because you're going to have to update them anyway) or to check the history of the file and move the repository back to before the last release. Also, another note about downloading textures! Depending on the Pokemon, they may simply have two texture files (a base and a shiny), or they may have many more. This guide assumes there are only two textures, like with Voltorb. If there are more, please refer to the advanced section after this.
+
+Now with your downloaded base files, open them up in your image editor of choice (I recommend Aseperite, Photoshop, or BlockBench) and begin your edits. Though it may be difficult to imagine what your changes will look like. For this, you will first need to download and install BlockBench, then obtain a copy of the Pokemon model you're creating your texture for. To get the model, download the `.geo.json` file from the Cobblemon Repo's assets. Then once downloaded, drag and drop your `.geo.json` model file into your BlockBench, followed by your modified texture as an import. You should now be able to directly see what your changes have done to your model. You can even draw directly on the model or have your changes live update using BlockBench.
+
+### The Aspects/Features
 
 
-### The textures
+# Advanced Pokemon
+### Multiple Textures
+### Models
+### Animations
+### Posers
+### Species
