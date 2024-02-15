@@ -22,5 +22,13 @@ If you don't already know the difference, it is fundamental to understand the di
 * Resource packs are useful for players playing on servers (which have a data pack with the data)
 * A single "pack" with the data and resource pack files together are useful for players who are playing in singleplayer, and need both the data and the assets
 
-If you've never created either of these packs before, fundamental to the both resource and data packs is the `pack.mcmeta` file, which tell Minecraft to load this pack as well as providing additional details. TODO: Add more pack creation information
+If you've never created either of these packs before, fundamental to the both resource and data packs is the `pack.mcmeta` file, which tell Minecraft to load this pack as well as provides additional details. 
+**// TODO: Add more pack creation information**
 
+# Creating Your Skin
+So how do I start creating my skin? Well assuming your skin only modifies the texture, not a model, you're going to need: an idea, textures, aspect/feature assignment files, and a resolver file. For skins that go a step further and modify models, animations, posers, or stats, read the next section on [Advanced Skins]().
+
+### The idea
+
+
+### The textures
