@@ -14,7 +14,7 @@ SkiesSkins is a skin management system that allows you to create virtual skins f
 * Direct give skin commands
 * Scraping System (soonTM)
 
-This wiki will detail how to do the initial setup and configuration of the mod. I have also written a guide to understanding Cobblemon's aspect system in a way that allows you to create your own "skins" or "forms" of Pokemon here.
+This wiki will detail how to do the initial setup and configuration of the mod. I have also written a guide to understanding Cobblemon's aspect system in a way that allows you to create your own "skins" or "forms" of Pokemon [here](https://github.com/PokeSkies/SkiesSkins-Wiki/wiki/Cobblemon-Aspects-Textures).
 
 ***
 
