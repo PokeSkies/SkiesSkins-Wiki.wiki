@@ -1,4 +1,18 @@
-Welcome to the SkiesSkins wiki! This is still a work in progress and will be updated over time.
+# SkiesSkins Wiki
+SkiesSkins is a skin management system that allows you to create virtual skins for players to collect and apply to their own Pokemon! A wide variety of features are provided right away, which include:
+* (mostly) Infinite skins
+** Full aspect customization
+** Display names
+** Descriptions (multi-line optional)
+* (mostly) Infinite Shops
+** Random Skin sets with automated refresh timers
+** Static Skin sets
+** Package sets
+** Per skin currency(s)
+** Purchase limits
+** Permission based discounts (soonTM)
+* Direct give skin commands
+* Scraping System (soonTM)
 
 ***
 
