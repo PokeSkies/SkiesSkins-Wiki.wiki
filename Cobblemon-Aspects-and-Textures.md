@@ -38,8 +38,10 @@ Assuming you're making the textures yourself, you'll need to first download the 
 
 Now with your downloaded base files, open them up in your image editor of choice (I recommend Aseperite, Photoshop, or BlockBench) and begin your edits. Though it may be difficult to imagine what your changes will look like. For this, you will first need to download and install BlockBench, then obtain a copy of the Pokemon model you're creating your texture for. To get the model, download the `.geo.json` file from the [Cobblemon Repo's assets](https://gitlab.com/cable-mc/cobblemon/-/tree/main/common/src/main/resources/assets/cobblemon/bedrock/pokemon/models?ref_type=heads). Then once downloaded, drag and drop your `.geo.json` model file into your BlockBench, followed by your modified texture as an import. You should now be able to directly see what your changes have done to your model. You can even draw directly on the model or have your changes live update using BlockBench.
 
-### The Aspects/Features
-At the heart of it all are the aspects! 
+Once your texture files are created, you need to place them inside your Resource Pack for distribution to players. Specifically, textures *should* go in the `/assets/cobblemon/textures/pokemon/<####_pokemon>/` folder. An example for a Voltorb skin would be to place it in the `/assets/cobblemon/textures/pokemon/0100_voltorb/` folder. You do not have to place them here if you know what you're doing, but I would not recommend it if you don't. Whenever you end up placing them, please keep in mind the file path for later use.
+
+### Aspects/Features Files
+Feature files are how you define a Pokemon as being "capable" of holding a certain aspect. If an aspect can be applied to the Pokemon (either via give or edit), then a Resolver File will determine how the Pokemon visibly changes and a species file will change how it changes stats-wise.
 
 # Advanced Pokemon
 ### Multiple Textures
